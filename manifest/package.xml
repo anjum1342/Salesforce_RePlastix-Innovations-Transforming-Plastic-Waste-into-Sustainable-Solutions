@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Re_Plastic_Innovations_Plastic_Waste__c</members>
+        <members>Re_Plastic_Innovations_Recycling_Center__c</members>
+        <members>Re_Plastic_Innovations_Recycled_Product__c</members>
+        <members>Re_Plastic_Innovations_Order__c</members>
+        <members>Re_Plastic_Innovations_Restock_Request__c</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>Re_Plastic_Innovations_Plastic_Waste__c</members>
+        <members>Re_Plastic_Innovations_Recycling_Center__c</members>
+        <members>Re_Plastic_Innovations_Recycled_Product__c</members>
+        <members>Re_Plastic_Innovations_Order__c</members>
+        <members>Re_Plastic_Innovations_Restock_Request__c</members>
+        <name>CustomTab</name>
+    </types>
+    <types>
+        <members>Re_Plastic_Innovations</members>
+        <name>CustomApplication</name>
+    </types>
+    <types>
+        <members>InventoryManager</members>
+        <members>EmailNotificationHelper</members>
+        <members>InventoryManagerTest</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
+        <members>UpdateStockAfterOrder</members>
+        <members>UpdateStockAfterRestockApproval</members>
+        <name>ApexTrigger</name>
+    </types>
+    <types>
+        <members>Recycling_Manager</members>
+        <members>Sales_Representative</members>
+        <members>Warehouse_Supervisor</members>
+        <name>Role</name>
+    </types>
+    <types>
+        <members>Platform 1</members>
+        <members>Platform 2</members>
+        <members>Platform 3</members>
+        <name>Profile</name>
+    </types>
+    <version>62.0</version>
+</Package>
