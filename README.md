@@ -53,4 +53,4 @@ Salesforce Platform, Lightning Experience, Apex, Flow Builder, Developer Console
 Objects, fields, tabs, the Lightning app, roles, profiles, users and sharing rules are configured in the Salesforce org through Setup. Deploy the Apex classes and triggers from the `apex/` folder, and replace the placeholder address in `EmailNotificationHelper.cls` with the real warehouse manager email.
 
 ## Author
-Your Name
+Pune Anjum
